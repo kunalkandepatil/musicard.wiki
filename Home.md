@@ -11,8 +11,8 @@ npm install musicard
 ***
 
 # Documentations
-| [Usage](https://github.com/unburn/musicard/wiki/Usage) | [Theme](https://github.com/unburn/musicard/wiki/Themes) |
-|-------|-------|
+| [About](https://github.com/unburn/musicard/wiki) | [Usage](https://github.com/unburn/musicard/wiki/Usage) | [Theme](https://github.com/unburn/musicard/wiki/Themes) |
+|-------|-------|-------|
 ***
 
 # Community
