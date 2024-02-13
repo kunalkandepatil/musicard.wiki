@@ -11,4 +11,4 @@ Join our Discord community for support.
 
 [![discord](https://ik.imagekit.io/unburn/tr:w-0.4/discord.png?updatedAt=1707810780860)](https://unburn.tech/discord)
 
-## Licenced
+# Licenced
