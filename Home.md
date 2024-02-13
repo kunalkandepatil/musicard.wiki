@@ -6,6 +6,10 @@
 npm install musicard
 ```
 
+# Documentations
+- For usage & examples -> [Here](https://github.com/unburn/musicard/wiki/Usage)
+- To explore all themes -> [Here](https://github.com/unburn/musicard/wiki/Usage)
+
 # Community
 Join our Discord community for support.
 
