@@ -1,1 +1,1 @@
-![discord](https://ik.imagekit.io/unburn/discord.png?updatedAt=1707810780860)
+![discord](https://ik.imagekit.io/unburn/badge.png?updatedAt=1707810780755)
